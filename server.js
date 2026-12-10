@@ -8,7 +8,7 @@ app.use(express.static('.'));
 // Backend REST API endpoint
 app.get('/api/hello', (req, res) => {
   const name = req.query.name || 'World';
-  res.send(`Hello, ${name}! This response came live from Azure App Service in Switzerland North.`);
+  res.send(`Hello, ${name}! This response came live from Azure App Service in Belgium Central.`);
 });
 
 app.listen(port, () => console.log(`Running on port ${port}`));
