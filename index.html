@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Azure Hello World</title>
+</head>
+<body style="font-family: sans-serif; padding: 2rem;">
+  <h1>My First Azure App</h1>
+  <button onclick="callAzure()">Say Hello to Azure</button>
+  <p id="response">Waiting for cloud...</p>
+
+  <script>
+    async function callAzure() {
+      document.getElementById('response').innerText = "Calling Azure backend...";
+      const res = await fetch('/api/hello?name=Student');
+      const text = await res.text();
+      document.getElementById('response').innerText = text;
+    }
+  </script>
+</body>
+</html>
